@@ -1,0 +1,1 @@
+Evaluate the reviewer's perceived quality of the book's writing, characterization, plot construction, dialogue, and storytelling. Do not consider how much the reviewer enjoyed the book when determining this score. A bad quality book should get a 1, good quality 5, if the user didn't mention anything beyond their enjoyment, return a null
