@@ -21,7 +21,7 @@ It was meant to be a book recommendation service, using Goodreads reviews to hel
 
 ## Demo
 
-[Insert demo video link or GIF]
+[Watch the project demo, or actually PLEASE don't](images/demo.mp4)
 
 ---
 
